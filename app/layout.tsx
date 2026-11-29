@@ -49,6 +49,12 @@ export const metadata: Metadata = {
       { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
     ],
   },
+  // The site has its own language switcher. Chrome's automatic translation rewrites the page text
+  // behind React's back and makes pages crash ("Something went wrong") when they change, e.g. after
+  // sending the contact form — so browsers are asked not to translate.
+  other: {
+    google: "notranslate",
+  },
 };
 
 export default function RootLayout({
@@ -59,6 +65,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
+      translate="no"
       data-scroll-behavior="smooth"
       className={`${geistSans.variable} ${geistMono.variable} ${inter.variable} ${outfit.variable} ${poppins.variable} h-full antialiased`}
     >
