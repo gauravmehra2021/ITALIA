@@ -28,6 +28,33 @@ const COUNTRIES = [
   'United Kingdom','United States','Uruguay','Uzbekistan','Venezuela','Vietnam','Yemen','Zambia','Zimbabwe'
 ].map(c => ({ value: c, label: c }))
 
+/** Country codes for the phone number; Italy is the default. */
+const PHONE_CODES = [
+  { code: '+39', label: 'Italy' },
+  { code: '+91', label: 'India' },
+  { code: '+92', label: 'Pakistan' },
+  { code: '+880', label: 'Bangladesh' },
+  { code: '+977', label: 'Nepal' },
+  { code: '+94', label: 'Sri Lanka' },
+  { code: '+44', label: 'United Kingdom' },
+  { code: '+49', label: 'Germany' },
+  { code: '+33', label: 'France' },
+  { code: '+34', label: 'Spain' },
+  { code: '+351', label: 'Portugal' },
+  { code: '+30', label: 'Greece' },
+  { code: '+41', label: 'Switzerland' },
+  { code: '+43', label: 'Austria' },
+  { code: '+32', label: 'Belgium' },
+  { code: '+31', label: 'Netherlands' },
+  { code: '+971', label: 'UAE' },
+  { code: '+966', label: 'Saudi Arabia' },
+  { code: '+974', label: 'Qatar' },
+  { code: '+965', label: 'Kuwait' },
+  { code: '+968', label: 'Oman' },
+  { code: '+1', label: 'USA / Canada' },
+  { code: '+61', label: 'Australia' },
+]
+
 export default function ContactPage() {
   const { t, language } = useLanguage()
 
@@ -42,6 +69,7 @@ export default function ContactPage() {
     message: '',
     preferredContact: 'email',
   })
+  const [phoneCode, setPhoneCode] = useState('+39')
   const [loading, setLoading]     = useState(false)
   const [submitted, setSubmitted] = useState(false)
   const [error, setError]         = useState<string | null>(null)
@@ -116,8 +144,11 @@ export default function ContactPage() {
         .map((service) => serviceOptions.indexOf(service))
         .filter((idx) => idx >= 0)
 
+      // Country code first, then the number: "+39 333 1234567" opens WhatsApp for the team.
+      const phoneDigits = form.phone.trim()
       await submitContactForm({
         ...form,
+        phone: phoneDigits ? `${phoneCode} ${phoneDigits}` : '',
         subjectIndex: subjectIndex >= 0 ? subjectIndex : undefined,
         serviceIndices,
         language,
@@ -212,13 +243,28 @@ export default function ContactPage() {
                       </div>
                       <div className="cnt-form-group">
                         <label className="cnt-label">{t('contact.form.phone') || 'Phone Number'}</label>
-                        <input
-                          className="cnt-input"
-                          type="tel"
-                          placeholder={t('contact.form.phonePlaceholder') || '+39 000 000 0000'}
-                          value={form.phone}
-                          onChange={(e) => setForm({ ...form, phone: e.target.value })}
-                        />
+                        <div style={{ display: 'flex', gap: 8 }}>
+                          <select
+                            className="cnt-input"
+                            aria-label="Country code"
+                            style={{ width: 130, flex: 'none' }}
+                            value={phoneCode}
+                            onChange={(e) => setPhoneCode(e.target.value)}
+                          >
+                            {PHONE_CODES.map((c) => (
+                              <option key={c.code + c.label} value={c.code}>{c.code} {c.label}</option>
+                            ))}
+                          </select>
+                          <input
+                            className="cnt-input"
+                            type="tel"
+                            inputMode="tel"
+                            style={{ flex: 1, minWidth: 0 }}
+                            placeholder="333 123 4567"
+                            value={form.phone}
+                            onChange={(e) => setForm({ ...form, phone: e.target.value.replace(/[^\d\s\-()]/g, '') })}
+                          />
+                        </div>
                       </div>
                     </div>
 
