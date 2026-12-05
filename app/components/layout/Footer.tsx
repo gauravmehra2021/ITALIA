@@ -53,7 +53,7 @@ const Footer = () => {
             {/* Col 1 — About */}
             <div className="footer-col footer-col-about">
               <Link href="/" className="footer-about-logo">
-                <img src="/images/updated-logo.png" alt="SS EUROPA SOSTEGNO E SOLUZIONI PER L'EUROPA Logo" />
+                <img src="/images/ss-europa-logo.png" alt="SS Europa – Sostegno e Soluzioni per l'Europa" />
               </Link>
           <p className="footer-about-desc">
   {t('footer.aboutDesc') || "SS EUROPA {Sostegno e Soluzioni per l'Europa} is your professional partner for immigration, tax, welfare, and administrative services in Italy."}

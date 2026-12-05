@@ -165,9 +165,9 @@ const Header = () => {
           {/* Logo */}
           <Link href="/" className="flex shrink-0 items-center">
             <img
-              src="/images/updated-logo.png"
-              alt="AMEI Logo"
-              className="h-[44px] w-auto object-contain sm:h-[52px] lg:h-[60px]"
+              src="/images/ss-europa-logo.png"
+              alt="SS Europa – Sostegno e Soluzioni per l'Europa"
+              className="h-[44px] w-auto object-contain sm:h-[52px] md:h-[36px] lg:h-[60px]"
             />
           </Link>
 
