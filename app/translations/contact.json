@@ -53,11 +53,12 @@
         "messagePlaceholder": "Descrivi la tua situazione o domanda in dettaglio...",
         "gdpr": {
           "title": "Informativa sulla Privacy (GDPR)",
-          "body": "Informativa resa ai sensi del Regolamento (UE) 2016/679 (GDPR) del 27 aprile 2016. Gruppo Europa srl, con sede legale a Milano, Via Pergolesi 2/a, in qualità di Titolare del trattamento, informa che i dati personali forniti saranno trattati esclusivamente per finalità di contatto con l'interessato, come da specifica richiesta.",
+          "body": "Titolare del trattamento: SS Europa – Sostegno e Soluzioni per l'Europa (AMEI), Via Saverio Bettinelli 8/10, 46100 Mantova (MN), P.IVA 02785740206. Ai sensi del Regolamento (UE) 2016/679 (GDPR), usiamo i dati che ci fornisci per rispondere alla tua richiesta e ricontattarti. I consensi facoltativi qui sotto si possono revocare in qualsiasi momento scrivendo a Info@sseuropa.com.",
           "consent1": "* Ho letto l'informativa e acconsento al trattamento dei miei dati personali per essere contattato come richiesto.",
           "consent2": "Acconsento al trattamento dei miei dati per finalità pubblicitarie o promozionali.",
           "consent3": "Acconsento alla comunicazione dei miei dati a terzi per le rispettive finalità di marketing e promozione.",
-          "required": "I campi contrassegnati con * sono obbligatori."
+          "required": "I campi contrassegnati con * sono obbligatori.",
+          "readPolicy": "Leggi l'informativa completa"
         },
         "submit": "Invia messaggio →",
         "sending": "Invio in corso..."
@@ -168,11 +169,12 @@
         "messagePlaceholder": "Please describe your situation or question in detail...",
         "gdpr": {
           "title": "Privacy Information (GDPR)",
-          "body": "Information provided pursuant to Regulation (EU) 2016/679 (GDPR) of 27 April 2016. Gruppo Europa srl, with registered office in Milan, Via Pergolesi 2/a, as Data Controller, informs you that the personal data you provide will be processed exclusively for the purpose of contacting the data subject as per your specific request.",
+          "body": "Data controller: SS Europa – Sostegno e Soluzioni per l'Europa (AMEI), Via Saverio Bettinelli 8/10, 46100 Mantova (MN), P.IVA 02785740206. Under Regulation (EU) 2016/679 (GDPR), we use the data you give us to answer your request and contact you about it. You can withdraw the optional consents below at any time by writing to Info@sseuropa.com.",
           "consent1": "* I have read the information and I consent to the processing of my personal data for the purpose of being contacted as requested.",
           "consent2": "I consent to the processing of my data for advertising or promotional purposes.",
           "consent3": "I consent to the communication of my data to third parties for their respective marketing and promotional purposes.",
-          "required": "Fields marked with * are required."
+          "required": "Fields marked with * are required.",
+          "readPolicy": "Read the full Privacy Policy"
         },
         "submit": "Send Message →",
         "sending": "Sending..."
@@ -283,11 +285,12 @@
         "messagePlaceholder": "براہ کرم اپنی صورتحال یا سوال کی تفصیل سے وضاحت کریں...",
         "gdpr": {
           "title": "پرائیویسی سے متعلق معلومات (GDPR)",
-          "body": "یہ معلومات 27 اپریل 2016 کے Regulation (EU) 2016/679 (GDPR) کے تحت فراہم کی گئی ہیں۔ Gruppo Europa srl، جس کا رجسٹرڈ دفتر Milano، Via Pergolesi 2/a میں ہے، بطور ڈیٹا کنٹرولر آپ کو مطلع کرتا ہے کہ آپ کی فراہم کردہ ذاتی معلومات صرف آپ کی مخصوص درخواست کے مطابق متعلقہ فرد سے رابطے کے مقصد کے لیے استعمال کی جائیں گی۔",
+          "body": "ڈیٹا کنٹرولر: SS Europa – Sostegno e Soluzioni per l'Europa (AMEI), Via Saverio Bettinelli 8/10, 46100 Mantova (MN), P.IVA 02785740206۔ Regulation (EU) 2016/679 (GDPR) کے تحت، ہم آپ کی دی گئی معلومات صرف آپ کی درخواست کا جواب دینے اور اس بارے میں آپ سے رابطہ کرنے کے لیے استعمال کرتے ہیں۔ نیچے دی گئی اختیاری اجازتیں آپ کسی بھی وقت Info@sseuropa.com پر لکھ کر واپس لے سکتے ہیں۔",
           "consent1": "* میں نے معلومات پڑھ لی ہیں اور درخواست کے مطابق مجھ سے رابطہ کرنے کے مقصد سے اپنی ذاتی معلومات کے استعمال کی اجازت دیتا/دیتی ہوں۔",
           "consent2": "میں اشتہاری یا تشہیری مقاصد کے لیے اپنی معلومات کے استعمال کی اجازت دیتا/دیتی ہوں۔",
           "consent3": "میں اپنی معلومات کو تیسرے فریق کو ان کے متعلقہ مارکیٹنگ اور تشہیری مقاصد کے لیے فراہم کرنے کی اجازت دیتا/دیتی ہوں۔",
-          "required": "* کے نشان والے خانے لازمی ہیں۔"
+          "required": "* کے نشان والے خانے لازمی ہیں۔",
+          "readPolicy": "مکمل پرائیویسی پالیسی پڑھیں"
         },
         "submit": "پیغام بھیجیں →",
         "sending": "بھیجا جا رہا ہے..."
@@ -414,11 +417,12 @@
         "messagePlaceholder": "অনুগ্রহ করে আপনার পরিস্থিতি বা প্রশ্ন বিস্তারিতভাবে বর্ণনা করুন...",
         "gdpr": {
           "title": "গোপনীয়তা সংক্রান্ত তথ্য (GDPR)",
-          "body": "27 এপ্রিল 2016-এর Regulation (EU) 2016/679 (GDPR) অনুসারে প্রদত্ত তথ্য। Gruppo Europa srl, যার নিবন্ধিত কার্যালয় Milano, Via Pergolesi 2/a-তে অবস্থিত, ডেটা কন্ট্রোলার হিসেবে আপনাকে জানাচ্ছে যে আপনার প্রদত্ত ব্যক্তিগত তথ্য শুধুমাত্র আপনার নির্দিষ্ট অনুরোধ অনুযায়ী সংশ্লিষ্ট ব্যক্তির সাথে যোগাযোগের উদ্দেশ্যে ব্যবহার করা হবে।",
+          "body": "ডেটা কন্ট্রোলার: SS Europa – Sostegno e Soluzioni per l'Europa (AMEI), Via Saverio Bettinelli 8/10, 46100 Mantova (MN), P.IVA 02785740206। Regulation (EU) 2016/679 (GDPR) অনুযায়ী, আপনার দেওয়া তথ্য আমরা শুধু আপনার অনুরোধের উত্তর দিতে এবং এ বিষয়ে আপনার সাথে যোগাযোগ করতে ব্যবহার করি। নিচের ঐচ্ছিক সম্মতিগুলি আপনি যেকোনো সময় Info@sseuropa.com-এ লিখে প্রত্যাহার করতে পারেন।",
           "consent1": "* আমি তথ্যটি পড়েছি এবং অনুরোধ অনুযায়ী আমার সাথে যোগাযোগের উদ্দেশ্যে আমার ব্যক্তিগত তথ্য প্রক্রিয়াকরণে সম্মতি দিচ্ছি।",
           "consent2": "আমি বিজ্ঞাপন বা প্রচারমূলক উদ্দেশ্যে আমার তথ্য প্রক্রিয়াকরণে সম্মতি দিচ্ছি।",
           "consent3": "আমি তৃতীয় পক্ষের নিজ নিজ বিপণন ও প্রচারমূলক উদ্দেশ্যে আমার তথ্য প্রদানে সম্মতি দিচ্ছি।",
-          "required": "* চিহ্নিত ঘরগুলি আবশ্যক।"
+          "required": "* চিহ্নিত ঘরগুলি আবশ্যক।",
+          "readPolicy": "সম্পূর্ণ গোপনীয়তা নীতি পড়ুন"
         },
         "submit": "বার্তা পাঠান →",
         "sending": "পাঠানো হচ্ছে..."
@@ -545,11 +549,12 @@
         "messagePlaceholder": "ਕਿਰਪਾ ਕਰਕੇ ਆਪਣੀ ਸਥਿਤੀ ਜਾਂ ਸਵਾਲ ਬਾਰੇ ਵਿਸਥਾਰ ਨਾਲ ਦੱਸੋ...",
         "gdpr": {
           "title": "ਪ੍ਰਾਈਵੇਸੀ ਜਾਣਕਾਰੀ (GDPR)",
-          "body": "27 ਅਪ੍ਰੈਲ 2016 ਦੇ Regulation (EU) 2016/679 (GDPR) ਦੇ ਅਨੁਸਾਰ ਪ੍ਰਦਾਨ ਕੀਤੀ ਗਈ ਜਾਣਕਾਰੀ। Gruppo Europa srl, ਜਿਸਦਾ ਰਜਿਸਟਰਡ ਦਫ਼ਤਰ Milano, Via Pergolesi 2/a ਵਿੱਚ ਹੈ, ਡੇਟਾ ਕੰਟਰੋਲਰ ਵਜੋਂ ਤੁਹਾਨੂੰ ਸੂਚਿਤ ਕਰਦਾ ਹੈ ਕਿ ਤੁਹਾਡੇ ਦੁਆਰਾ ਪ੍ਰਦਾਨ ਕੀਤਾ ਗਿਆ ਨਿੱਜੀ ਡੇਟਾ ਸਿਰਫ਼ ਤੁਹਾਡੀ ਖਾਸ ਬੇਨਤੀ ਅਨੁਸਾਰ ਸਬੰਧਤ ਵਿਅਕਤੀ ਨਾਲ ਸੰਪਰਕ ਕਰਨ ਦੇ ਉਦੇਸ਼ ਲਈ ਹੀ ਵਰਤਿਆ ਜਾਵੇਗਾ।",
+          "body": "ਡੇਟਾ ਕੰਟਰੋਲਰ: SS Europa – Sostegno e Soluzioni per l'Europa (AMEI), Via Saverio Bettinelli 8/10, 46100 Mantova (MN), P.IVA 02785740206। Regulation (EU) 2016/679 (GDPR) ਦੇ ਅਨੁਸਾਰ, ਅਸੀਂ ਤੁਹਾਡੇ ਦਿੱਤੇ ਡੇਟਾ ਨੂੰ ਸਿਰਫ਼ ਤੁਹਾਡੀ ਬੇਨਤੀ ਦਾ ਜਵਾਬ ਦੇਣ ਅਤੇ ਇਸ ਬਾਰੇ ਤੁਹਾਡੇ ਨਾਲ ਸੰਪਰਕ ਕਰਨ ਲਈ ਵਰਤਦੇ ਹਾਂ। ਹੇਠਾਂ ਦਿੱਤੀਆਂ ਵਿਕਲਪਿਕ ਸਹਿਮਤੀਆਂ ਤੁਸੀਂ ਕਿਸੇ ਵੀ ਸਮੇਂ Info@sseuropa.com 'ਤੇ ਲਿਖ ਕੇ ਵਾਪਸ ਲੈ ਸਕਦੇ ਹੋ।",
           "consent1": "* ਮੈਂ ਜਾਣਕਾਰੀ ਪੜ੍ਹ ਲਈ ਹੈ ਅਤੇ ਬੇਨਤੀ ਅਨੁਸਾਰ ਮੇਰੇ ਨਾਲ ਸੰਪਰਕ ਕਰਨ ਦੇ ਉਦੇਸ਼ ਲਈ ਆਪਣੇ ਨਿੱਜੀ ਡੇਟਾ ਦੀ ਪ੍ਰਕਿਰਿਆ ਲਈ ਸਹਿਮਤੀ ਦਿੰਦਾ/ਦਿੰਦੀ ਹਾਂ।",
           "consent2": "ਮੈਂ ਵਿਗਿਆਪਨ ਜਾਂ ਪ੍ਰਚਾਰਕ ਉਦੇਸ਼ਾਂ ਲਈ ਆਪਣੇ ਡੇਟਾ ਦੀ ਪ੍ਰਕਿਰਿਆ ਲਈ ਸਹਿਮਤੀ ਦਿੰਦਾ/ਦਿੰਦੀ ਹਾਂ।",
           "consent3": "ਮੈਂ ਆਪਣੇ ਡੇਟਾ ਨੂੰ ਤੀਜੀ ਧਿਰਾਂ ਨੂੰ ਉਹਨਾਂ ਦੇ ਆਪੋ-ਆਪਣੇ ਮਾਰਕੀਟਿੰਗ ਅਤੇ ਪ੍ਰਚਾਰਕ ਉਦੇਸ਼ਾਂ ਲਈ ਦੇਣ ਦੀ ਸਹਿਮਤੀ ਦਿੰਦਾ/ਦਿੰਦੀ ਹਾਂ।",
-          "required": "* ਨਾਲ ਚਿੰਨ੍ਹਿਤ ਖਾਨੇ ਲਾਜ਼ਮੀ ਹਨ।"
+          "required": "* ਨਾਲ ਚਿੰਨ੍ਹਿਤ ਖਾਨੇ ਲਾਜ਼ਮੀ ਹਨ।",
+          "readPolicy": "ਪੂਰੀ ਪ੍ਰਾਈਵੇਸੀ ਨੀਤੀ ਪੜ੍ਹੋ"
         },
         "submit": "ਸੁਨੇਹਾ ਭੇਜੋ →",
         "sending": "ਭੇਜਿਆ ਜਾ ਰਿਹਾ ਹੈ..."
@@ -676,11 +681,12 @@
         "messagePlaceholder": "කරුණාකර ඔබේ තත්ත්වය හෝ ප්‍රශ්නය විස්තරාත්මකව විස්තර කරන්න...",
         "gdpr": {
           "title": "පෞද්ගලිකත්ව තොරතුරු (GDPR)",
-          "body": "2016 අප්‍රේල් 27 දිනැති Regulation (EU) 2016/679 (GDPR) අනුව සපයන ලද තොරතුරු. Milano, Via Pergolesi 2/a හි ලියාපදිංචි කාර්යාලය ඇති Gruppo Europa srl, දත්ත පාලකයා ලෙස, ඔබ සපයන පුද්ගලික දත්ත ඔබේ නිශ්චිත ඉල්ලීම අනුව අදාළ පුද්ගලයා සම්බන්ධ කර ගැනීමේ අරමුණ සඳහා පමණක් සකසනු ලබන බව ඔබට දන්වා සිටියි.",
+          "body": "දත්ත පාලකයා: SS Europa – Sostegno e Soluzioni per l'Europa (AMEI), Via Saverio Bettinelli 8/10, 46100 Mantova (MN), P.IVA 02785740206. Regulation (EU) 2016/679 (GDPR) අනුව, ඔබ ලබා දෙන දත්ත අපි භාවිත කරන්නේ ඔබේ ඉල්ලීමට පිළිතුරු දීමට සහ ඒ ගැන ඔබ සම්බන්ධ කර ගැනීමට පමණි. පහත ඇති විකල්ප එකඟතා ඕනෑම වේලාවක Info@sseuropa.com වෙත ලිවීමෙන් ඉවත් කර ගත හැක.",
           "consent1": "* මම තොරතුරු කියවා ඇති අතර, ඉල්ලූ පරිදි මා සම්බන්ධ කර ගැනීමේ අරමුණ සඳහා මගේ පුද්ගලික දත්ත සැකසීමට එකඟ වෙමි.",
           "consent2": "දැන්වීම් හෝ ප්‍රවර්ධන අරමුණු සඳහා මගේ දත්ත සැකසීමට මම එකඟ වෙමි.",
           "consent3": "තෙවන පාර්ශවයන්ට ඔවුන්ගේ අදාළ අලෙවිකරණ සහ ප්‍රවර්ධන අරමුණු සඳහා මගේ දත්ත සන්නිවේදනය කිරීමට මම එකඟ වෙමි.",
-          "required": "* සලකුණු කර ඇති ක්ෂේත්‍ර අනිවාර්ය වේ."
+          "required": "* සලකුණු කර ඇති ක්ෂේත්‍ර අනිවාර්ය වේ.",
+          "readPolicy": "සම්පූර්ණ පෞද්ගලිකත්ව ප්‍රතිපත්තිය කියවන්න"
         },
         "submit": "පණිවිඩය යවන්න →",
         "sending": "යවමින්..."
@@ -807,11 +813,12 @@
         "messagePlaceholder": "يرجى وصف حالتك أو سؤالك بالتفصيل...",
         "gdpr": {
           "title": "معلومات الخصوصية (GDPR)",
-          "body": "معلومات مقدمة وفقًا للائحة Regulation (EU) 2016/679 (GDPR) الصادرة في 27 أبريل 2016. تُعلمك Gruppo Europa srl، التي يقع مقرها المسجل في Milano، Via Pergolesi 2/a، بصفتها المتحكم في البيانات، بأن البيانات الشخصية التي تقدمها ستتم معالجتها حصريًا لغرض التواصل مع صاحب البيانات وفقًا لطلبك المحدد.",
+          "body": "المتحكم في البيانات: SS Europa – Sostegno e Soluzioni per l'Europa (AMEI), Via Saverio Bettinelli 8/10, 46100 Mantova (MN), P.IVA 02785740206. وفقًا للائحة Regulation (EU) 2016/679 (GDPR)، نستخدم البيانات التي تقدمها للرد على طلبك والتواصل معك بشأنه فقط. يمكنك سحب الموافقات الاختيارية أدناه في أي وقت بالكتابة إلى Info@sseuropa.com.",
           "consent1": "* لقد قرأت المعلومات وأوافق على معالجة بياناتي الشخصية لغرض التواصل معي حسب الطلب.",
           "consent2": "أوافق على معالجة بياناتي لأغراض إعلانية أو ترويجية.",
           "consent3": "أوافق على إبلاغ بياناتي إلى أطراف ثالثة لأغراض التسويق والترويج الخاصة بها.",
-          "required": "الحقول المميزة بعلامة * إلزامية."
+          "required": "الحقول المميزة بعلامة * إلزامية.",
+          "readPolicy": "اقرأ سياسة الخصوصية كاملة"
         },
         "submit": "إرسال الرسالة →",
         "sending": "جارٍ الإرسال..."

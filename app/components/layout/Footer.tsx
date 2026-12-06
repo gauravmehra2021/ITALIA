@@ -12,8 +12,15 @@ const offices = [
   },
 ]
 
+// The legal pages exist in Italian and English; other languages link with the English names.
+const legalLinks = [
+  { href: '/privacy-policy', it: 'Privacy Policy', en: 'Privacy Policy' },
+  { href: '/terms', it: 'Termini e condizioni', en: 'Terms & Conditions' },
+  { href: '/delete-account', it: "Elimina l'account", en: 'Delete account' },
+]
+
 const Footer = () => {
-  const { t } = useLanguage()
+  const { t, language } = useLanguage()
 
   const quickLinks = (() => {
     const raw = t('footer.quickLinks')
@@ -136,9 +143,16 @@ const Footer = () => {
       <div className="footer-bottom">
         <div className="container">
           <div className="footer-bottom-inner">
-            <p className="footer-bottom-legal">
-              {t('footer.bottomLine1')}
-            </p>
+            <div>
+              <p className="footer-bottom-legal">
+                {t('footer.bottomLine1')}
+              </p>
+              <nav className="footer-legal-links" aria-label="Legal">
+                {legalLinks.map((l) => (
+                  <Link key={l.href} href={l.href}>{language === 'it' ? l.it : l.en}</Link>
+                ))}
+              </nav>
+            </div>
             <div className="footer-bottom-right">
               Website by { '' }
               <a

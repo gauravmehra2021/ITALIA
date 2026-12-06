@@ -375,7 +375,10 @@ export default function ContactPage() {
                         <strong style={{ color: '#0d4a6b', display: 'block', marginBottom: '6px' }}>
                           {t('contact.form.gdpr.title') || 'Privacy Information (GDPR)'}
                         </strong>
-                        {t('contact.form.gdpr.body') || ''}
+                        {t('contact.form.gdpr.body') || ''}{' '}
+                        <Link href="/privacy-policy" target="_blank" style={{ color: '#004a99', fontWeight: 600, textDecoration: 'underline' }}>
+                          {t('contact.form.gdpr.readPolicy') || 'Read the full Privacy Policy'}
+                        </Link>
                       </div>
 
                       <label className="cnt-checkbox-label" style={{ border: 'none', padding: '6px 0', background: 'transparent', marginBottom: '10px', display: 'flex', alignItems: 'flex-start', gap: '10px' }}>
