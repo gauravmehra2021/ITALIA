@@ -57,6 +57,7 @@ const MobileMenuItem = ({ cat, t }: { cat: string; t: (key: string) => string | 
                 className="block border-l-[3px] border-[#004a99] bg-gray-50 px-4 py-2 text-[13px] text-[#555] hover:text-[#004a99]"
               >
                 {item}
+                
               </Link>
             </li>
           ))}
